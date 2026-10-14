@@ -1,0 +1,6 @@
+outs:
+- md5: 5960a6e6c4f0f2e24d38dfc7bb6e07e7.dir
+  size: 18905096
+  nfiles: 7
+  hash: md5
+  path: outside-in

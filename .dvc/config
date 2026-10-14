@@ -1,0 +1,6 @@
+[core]
+    analytics = false
+    remote = public
+    autostage = true
+['remote "public"']
+    url = https://imc26-starlink-aviation-public-r2.jinwei.me

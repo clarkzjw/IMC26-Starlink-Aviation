@@ -1,0 +1,6 @@
+*.kml
+anonymize_hostname.sh
+anonymize_ips.sh
+.DS_Store
+
+.env

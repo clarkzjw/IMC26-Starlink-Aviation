@@ -1,0 +1,13 @@
+[project]
+name = "imc26-starlink-aviation"
+version = "0.1.0"
+description = ""
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "cartopy>=0.26.0",
+    "dvc-s3>=3.3.0",
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.0",
+    "scipy>=1.18.1",
+]

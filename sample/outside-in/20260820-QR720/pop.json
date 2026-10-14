@@ -1,0 +1,522 @@
+[
+    {
+        "code": "acklnzl1",
+        "dns": "customer.acklnzl1.pop.starlinkisp.net.",
+        "city": "Auckland",
+        "country": "New Zealand",
+        "lat": -36.849346,
+        "lon": 174.765412,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "almykaz1",
+        "dns": "customer.almykaz1.pop.starlinkisp.net.",
+        "city": "Almaty",
+        "country": "Kazakhstan",
+        "lat": 43.251678,
+        "lon": 76.946311,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "ashnvax2",
+        "dns": "customer.ashnvax2.pop.starlinkisp.net.",
+        "city": "Ashburn",
+        "country": "USA",
+        "lat": 39.016363,
+        "lon": -77.459023,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "atlagax1",
+        "dns": "customer.atlagax1.pop.starlinkisp.net.",
+        "city": "Atlanta",
+        "country": "USA",
+        "lat": 33.758567,
+        "lon": -84.387874,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "bgtacol1",
+        "dns": "customer.bgtacol1.pop.starlinkisp.net.",
+        "city": "Bogot\u00e1",
+        "country": "Colombia",
+        "lat": 4.671384,
+        "lon": -74.156026,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "bnssarg1",
+        "dns": "customer.bnssarg1.pop.starlinkisp.net.",
+        "city": "Buenos Aires",
+        "country": "Argentina",
+        "lat": -34.590248,
+        "lon": -58.467164,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "brsabra1",
+        "dns": "customer.brsabra1.pop.starlinkisp.net.",
+        "city": "Bras\u00edlia",
+        "country": "Brazil",
+        "lat": -15.789087,
+        "lon": -47.910974,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "brseaus1",
+        "dns": "customer.brseaus1.pop.starlinkisp.net.",
+        "city": "Brisbane",
+        "country": "Australia",
+        "lat": -27.4654445,
+        "lon": 153.0273969,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "chcoilx1",
+        "dns": "customer.chcoilx1.pop.starlinkisp.net.",
+        "city": "Chicago",
+        "country": "USA",
+        "lat": 41.876212,
+        "lon": -87.631453,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "chrhnzl1",
+        "dns": "customer.chrhnzl1.pop.starlinkisp.net.",
+        "city": "Christchurch",
+        "country": "New Zealand",
+        "lat": -43.529015,
+        "lon": 172.596289,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "clgycan1",
+        "dns": "customer.clgycan1.pop.starlinkisp.net.",
+        "city": "Calgary",
+        "country": "Canada",
+        "lat": 51.0275074,
+        "lon": -114.0718831,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "dhkabgd1",
+        "dns": "customer.dhkabgd1.pop.starlinkisp.net.",
+        "city": "Dhaka",
+        "country": "Bangladesh",
+        "lat": 24.064969,
+        "lon": 90.235979,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "dllstxx1",
+        "dns": "customer.dllstxx1.pop.starlinkisp.net.",
+        "city": "Dallas",
+        "country": "USA",
+        "lat": 32.800748,
+        "lon": -96.819412,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "dnvrcox1",
+        "dns": "customer.dnvrcox1.pop.starlinkisp.net.",
+        "city": "Denver",
+        "country": "USA",
+        "lat": 39.745636,
+        "lon": -104.995636,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "dohaqat1",
+        "dns": "customer.dohaqat1.pop.starlinkisp.net.",
+        "city": "Doha",
+        "country": "Qatar",
+        "lat": 25.2930438,
+        "lon": 51.5070005,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "drwnaus1",
+        "dns": "customer.drwnaus1.pop.starlinkisp.net.",
+        "city": "Darwin",
+        "country": "Australia",
+        "lat": -12.456749,
+        "lon": 130.843567,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "frntdeu1",
+        "dns": "customer.frntdeu1.pop.starlinkisp.net.",
+        "city": "Frankfurt",
+        "country": "Germany",
+        "lat": 50.11967,
+        "lon": 8.73463,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "frtabra1",
+        "dns": "customer.frtabra1.pop.starlinkisp.net.",
+        "city": "Fortaleza",
+        "country": "Brazil",
+        "lat": -3.734787,
+        "lon": -38.458008,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "gtmygtm1",
+        "dns": "customer.gtmygtm1.pop.starlinkisp.net.",
+        "city": "Guatemala City",
+        "country": "Guatemala",
+        "lat": 14.6537315,
+        "lon": -90.5491616,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "jhngzaf1",
+        "dns": "customer.jhngzaf1.pop.starlinkisp.net.",
+        "city": "Johannesburg",
+        "country": "South Africa",
+        "lat": -26.137957,
+        "lon": 28.197517,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "jtnaidn2",
+        "dns": "customer.jtnaidn2.pop.starlinkisp.net.",
+        "city": "Jakarta",
+        "country": "Indonesia",
+        "lat": -6.237998,
+        "lon": 106.823452,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "knsymox1",
+        "dns": "customer.knsymox1.pop.starlinkisp.net.",
+        "city": "Kansas City",
+        "country": "USA",
+        "lat": 39.100941,
+        "lon": -94.581036,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "lgosnga1",
+        "dns": "customer.lgosnga1.pop.starlinkisp.net.",
+        "city": "Lagos",
+        "country": "Nigeria",
+        "lat": 6.449602,
+        "lon": 3.588328,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "limaper1",
+        "dns": "customer.limaper1.pop.starlinkisp.net.",
+        "city": "Lima",
+        "country": "Peru",
+        "lat": -12.094823,
+        "lon": -76.973532,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "lndngbr1",
+        "dns": "customer.lndngbr1.pop.starlinkisp.net.",
+        "city": "London",
+        "country": "UK",
+        "lat": 51.5115445,
+        "lon": -0.0028873,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "lsancax1",
+        "dns": "customer.lsancax1.pop.starlinkisp.net.",
+        "city": "Los Angeles",
+        "country": "USA",
+        "lat": 34.047942,
+        "lon": -118.255564,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "mdrdesp1",
+        "dns": "customer.mdrdesp1.pop.starlinkisp.net.",
+        "city": "Madrid",
+        "country": "Spain",
+        "lat": 40.433899,
+        "lon": -3.62408,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "mlbeaus1",
+        "dns": "customer.mlbeaus1.pop.starlinkisp.net.",
+        "city": "Melbourne",
+        "country": "Australia",
+        "lat": -37.821681,
+        "lon": 144.915458,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "mlnnita1",
+        "dns": "customer.mlnnita1.pop.starlinkisp.net.",
+        "city": "Milan",
+        "country": "Italy",
+        "lat": 45.478016,
+        "lon": 9.101828,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "mmbiind1",
+        "dns": "customer.mmbiind1.pop.starlinkisp.net.",
+        "city": "Mumbai",
+        "country": "India",
+        "lat": 19.0759837,
+        "lon": 72.8776559,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "mmmiflx1",
+        "dns": "customer.mmmiflx1.pop.starlinkisp.net.",
+        "city": "Miami",
+        "country": "USA",
+        "lat": 25.782648,
+        "lon": -80.193157,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "mnlaphl1",
+        "dns": "customer.mnlaphl1.pop.starlinkisp.net.",
+        "city": "Manila",
+        "country": "Philippines",
+        "lat": 14.564484,
+        "lon": 121.022368,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "mntlcan1",
+        "dns": "customer.mntlcan1.pop.starlinkisp.net.",
+        "city": "Montreal",
+        "country": "Canada",
+        "lat": 45.497188,
+        "lon": -73.570471,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "mplsmnx1",
+        "dns": "customer.mplsmnx1.pop.starlinkisp.net.",
+        "city": "Minneapolis",
+        "country": "USA",
+        "lat": 44.971385,
+        "lon": -93.254494,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "msctomn1",
+        "dns": "customer.msctomn1.pop.starlinkisp.net.",
+        "city": "Muscat",
+        "country": "Oman",
+        "lat": 23.72680095494799,
+        "lon": 57.79422307236845,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "nrbiken1",
+        "dns": "customer.nrbiken1.pop.starlinkisp.net.",
+        "city": "Nairobi",
+        "country": "Kenya",
+        "lat": -1.35008,
+        "lon": 36.749228,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "nwyynyx1",
+        "dns": "customer.nwyynyx1.pop.starlinkisp.net.",
+        "city": "New York",
+        "country": "USA",
+        "lat": 40.72,
+        "lon": -74.004561,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "prthaus1",
+        "dns": "customer.prthaus1.pop.starlinkisp.net.",
+        "city": "Perth",
+        "country": "Australia",
+        "lat": -31.864402,
+        "lon": 115.895935,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "qrtomex1",
+        "dns": "customer.qrtomex1.pop.starlinkisp.net.",
+        "city": "Quer\u00e9taro",
+        "country": "Mexico",
+        "lat": 20.567915,
+        "lon": -100.254141,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "sfiabgr1",
+        "dns": "customer.sfiabgr1.pop.starlinkisp.net.",
+        "city": "Sofia",
+        "country": "Bulgaria",
+        "lat": 42.702735,
+        "lon": 23.306259,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "sltyutx1",
+        "dns": "customer.sltyutx1.pop.starlinkisp.net.",
+        "city": "Salt Lake City",
+        "country": "USA",
+        "lat": 40.720873,
+        "lon": -111.984927,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "sngesgp1",
+        "dns": "customer.sngesgp1.pop.starlinkisp.net.",
+        "city": "Singapore",
+        "country": "Singapore",
+        "lat": 1.295229,
+        "lon": 103.789842,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "snjecax1",
+        "dns": "customer.snjecax1.pop.starlinkisp.net.",
+        "city": "San Jose",
+        "country": "USA",
+        "lat": 37.241767,
+        "lon": -121.782967,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "sntochl1",
+        "dns": "customer.sntochl1.pop.starlinkisp.net.",
+        "city": "Santiago",
+        "country": "Chile",
+        "lat": -33.357991,
+        "lon": -70.67626,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "splobra1",
+        "dns": "customer.splobra1.pop.starlinkisp.net.",
+        "city": "S\u00e3o Paulo",
+        "country": "Brazil",
+        "lat": -23.497589,
+        "lon": -46.814577,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "srbaidn2",
+        "dns": "customer.srbaidn2.pop.starlinkisp.net.",
+        "city": "Surabaya",
+        "country": "Indonesia",
+        "lat": -7.273023,
+        "lon": 112.74282,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "sttlwax1",
+        "dns": "customer.sttlwax1.pop.starlinkisp.net.",
+        "city": "Seattle",
+        "country": "USA",
+        "lat": 47.614347,
+        "lon": -122.338883,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "sydyaus1",
+        "dns": "customer.sydyaus1.pop.starlinkisp.net.",
+        "city": "Sydney",
+        "country": "Australia",
+        "lat": -33.785263,
+        "lon": 151.13149,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "tkyojpn1",
+        "dns": "customer.tkyojpn1.pop.starlinkisp.net.",
+        "city": "Tokyo",
+        "country": "Japan",
+        "lat": 35.686406,
+        "lon": 139.764809,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "tmpeazx1",
+        "dns": "customer.tmpeazx1.pop.starlinkisp.net.",
+        "city": "Tempe",
+        "country": "USA",
+        "lat": 33.395544,
+        "lon": -111.97012,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "trnocan1",
+        "dns": "customer.trnocan1.pop.starlinkisp.net.",
+        "city": "Toronto",
+        "country": "Canada",
+        "lat": 43.644672,
+        "lon": -79.384128,
+        "show": true,
+        "type": "netfac"
+    },
+    {
+        "code": "wrswpol1",
+        "dns": "customer.wrswpol1.pop.starlinkisp.net.",
+        "city": "Warsaw",
+        "country": "Poland",
+        "lat": 52.227354,
+        "lon": 21.003357,
+        "show": true,
+        "type": "netfac"
+    }
+]
