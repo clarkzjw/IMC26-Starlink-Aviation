@@ -30,7 +30,7 @@ series = {IMC '26}
 
 ## Datasets
 
-> ***Note: The dataset upload will be completed no later than the date of the conference.***
+> ***Note: The dataset upload will be completed soon.***
 
 ### Paper Result
 
